@@ -2,7 +2,7 @@
 
 *Who said what - and how many times?*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_word_census)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_word_census)
 
 ## How it went
 
