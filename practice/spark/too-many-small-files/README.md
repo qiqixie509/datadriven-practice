@@ -2,7 +2,7 @@
 
 *Two thousand files. One megabyte each. Athena says no.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/too_many_small_files)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/too_many_small_files)
 
 ## How it went
 
