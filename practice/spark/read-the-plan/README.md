@@ -2,7 +2,7 @@
 
 *30 MB table. 80 GB shuffle. Read the plan.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/read_the_plan)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/read_the_plan)
 
 ## How it went
 
