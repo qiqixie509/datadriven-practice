@@ -43,7 +43,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Alert Severity](./practice/spark/alert-severity) | Spark | Hard | 2026-10-05 |
 | [Alert Severity](./practice/sql/alert-severity) | SQL | Hard | 2026-10-05 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
-| [Above Average Product Prices](./practice/spark/above-average-product-prices) | Spark | Medium | 2026-10-05 |
+| [Above Average Product Prices](./practice/spark/above-average-product-prices) | Spark | Hard | 2026-10-05 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Hard | 2026-10-05 |
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
