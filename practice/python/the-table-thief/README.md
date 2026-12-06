@@ -2,7 +2,7 @@
 
 *Somewhere in that query, tables are hiding.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_table_thief)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_table_thief)
 
 ## How it went
 
