@@ -2,7 +2,7 @@
 
 *You renamed the column. Catalyst forgot how to prune.*
 
-[Spark · Medium · on DataDriven](https://datadriven.io/problems/push_it_down)
+[Spark · Easy · on DataDriven](https://datadriven.io/problems/push_it_down)
 
 ## How it went
 
