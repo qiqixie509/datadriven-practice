@@ -16,7 +16,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-10-13 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-10-13 |
 | [The Cloud Bill](./practice/sql/the-cloud-bill) | SQL | Hard | 2026-10-13 |
-| [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Easy | 2026-10-13 |
+| [The Heaviest Hitters](./practice/sql/the-heaviest-hitters) | SQL | Medium | 2026-10-13 |
 | [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-10-13 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-10-13 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-13 |
