@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
 | [Above Average Product Prices](./practice/spark/above-average-product-prices) | Spark | Medium | 2026-10-05 |
 | [Above Average Product Prices](./practice/sql/above-average-product-prices) | SQL | Medium | 2026-10-05 |
-| [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Medium | 2026-10-05 |
+| [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-10-04 |
 | [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-10-04 |
