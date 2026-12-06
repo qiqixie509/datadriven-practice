@@ -2,7 +2,7 @@
 
 *Mark the boundary value at a given point.*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/quantile_calculator)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/quantile_calculator)
 
 ## How it went
 
