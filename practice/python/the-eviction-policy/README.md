@@ -2,7 +2,7 @@
 
 *Fixed capacity. The key left idle longest is the one that goes.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_eviction_policy)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/the_eviction_policy)
 
 ## How it went
 
