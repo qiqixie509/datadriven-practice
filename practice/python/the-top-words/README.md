@@ -2,7 +2,7 @@
 
 *In every document, some words dominate the conversation.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_top_words)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/the_top_words)
 
 ## How it went
 

@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Easy | 2026-10-13 |
 | [The Eviction Policy](./practice/python/the-eviction-policy) | Python | Medium | 2026-10-13 |
 | [No Days Off](./practice/python/no-days-off) | Python | Medium | 2026-10-13 |
-| [The Top Words](./practice/python/the-top-words) | Python | Medium | 2026-10-13 |
+| [The Top Words](./practice/python/the-top-words) | Python | Hard | 2026-10-13 |
 | [The Month-by-Month Snapshot](./practice/python/the-month-by-month-snapshot) | Python | Medium | 2026-10-13 |
 | [The Word Census](./practice/python/the-word-census) | Python | Medium | 2026-10-13 |
 | [Twice on the Wire](./practice/python/twice-on-the-wire) | Python | Easy | 2026-10-13 |
