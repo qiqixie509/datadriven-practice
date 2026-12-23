@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-10-04 |
-| [Above Average Interactions](./practice/sql/above-average-interactions) | SQL | Medium | 2026-10-04 |
+| [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-04 |
 | [Crossed Signals](./practice/sql/crossed-signals) | SQL | Hard | 2026-10-04 |
 | [Seen Enough](./practice/spark/seen-enough) | Spark | Hard | 2026-10-04 |
 | [Seen Enough](./practice/sql/seen-enough) | SQL | Hard | 2026-10-04 |
