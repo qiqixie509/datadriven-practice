@@ -45,7 +45,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
 | [Never Came Cheap](./practice/spark/never-came-cheap) | Spark | Hard | 2026-10-05 |
 | [Never Came Cheap](./practice/sql/never-came-cheap) | SQL | Hard | 2026-10-05 |
-| [The Resume Sifter](./practice/python/the-resume-sifter) | Python | Easy | 2026-10-05 |
+| [No Record of You](./practice/python/no-record-of-you) | Python | Easy | 2026-10-05 |
 | [Above the Title](./practice/python/above-the-title) | Python | Hard | 2026-10-04 |
 | [Two Sides of the Ledger](./practice/sql/two-sides-of-the-ledger) | SQL | Hard | 2026-10-04 |
 | [Can't Stay Away](./practice/sql/can-t-stay-away) | SQL | Medium | 2026-10-04 |
