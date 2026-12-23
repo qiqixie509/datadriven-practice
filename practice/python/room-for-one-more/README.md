@@ -1,8 +1,8 @@
-# The Eviction Policy
+# Room for One More
 
-*Fixed capacity. The key left idle longest is the one that goes.*
+*Whoever you forgot is moving out*
 
-[Python · Easy · on DataDriven](https://datadriven.io/problems/the_eviction_policy)
+[Python · Easy · on DataDriven](https://datadriven.io/problems/room_for_one_more)
 
 ## How it went
 

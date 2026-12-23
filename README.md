@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-10-13 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-10-13 |
 | [The Quiet Middle](./practice/sql/the-quiet-middle) | SQL | Medium | 2026-10-13 |
-| [The Eviction Policy](./practice/python/the-eviction-policy) | Python | Easy | 2026-10-13 |
+| [Room for One More](./practice/python/room-for-one-more) | Python | Easy | 2026-10-13 |
 | [No Days Off](./practice/python/no-days-off) | Python | Medium | 2026-10-13 |
 | [The Top Words](./practice/python/the-top-words) | Python | Hard | 2026-10-13 |
 | [The Month-by-Month Snapshot](./practice/python/the-month-by-month-snapshot) | Python | Medium | 2026-10-13 |
