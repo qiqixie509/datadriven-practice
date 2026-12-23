@@ -40,7 +40,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-05 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
-| [Alert Severity](./practice/spark/alert-severity) | Spark | Hard | 2026-10-05 |
+| [Nothing in Between](./practice/spark/nothing-in-between) | Spark | Hard | 2026-10-05 |
 | [Nothing in Between](./practice/sql/nothing-in-between) | SQL | Hard | 2026-10-05 |
 | [Across the Aisles](./practice/sql/across-the-aisles) | SQL | Hard | 2026-10-05 |
 | [Never Came Cheap](./practice/spark/never-came-cheap) | Spark | Hard | 2026-10-05 |
