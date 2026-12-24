@@ -35,7 +35,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [Too Many Small Files](./practice/spark/too-many-small-files) | Spark | Medium | 2026-10-13 |
 | [The Word Count Shuffle Trap](./practice/spark/the-word-count-shuffle-trap) | Spark | Easy | 2026-10-13 |
 | [Look But Don't Touch](./practice/sql/look-but-don-t-touch) | SQL | Easy | 2026-10-06 |
-| [Content Engagement Data Model](./practice/data_modeling/content-engagement-data-model) | Data Modeling | Hard | 2026-10-06 |
+| [Secondhand Fame](./practice/data_modeling/secondhand-fame) | Data Modeling | Hard | 2026-10-06 |
 | [Between the Cameras](./practice/data_modeling/between-the-cameras) | Data Modeling | Easy | 2026-10-05 |
 | [Open for Business](./practice/data_modeling/open-for-business) | Data Modeling | Medium | 2026-10-05 |
 | [Against the House](./practice/python/against-the-house) | Python | Medium | 2026-10-05 |

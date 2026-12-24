@@ -1,8 +1,8 @@
-# Content Engagement Data Model
+# Secondhand Fame
 
-*Post published. Now measure everything that happens next.*
+*More people liked the copy*
 
-[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/content_engagement_data_model)
+[Data Modeling · Hard · on DataDriven](https://datadriven.io/problems/secondhand_fame)
 
 ## How it went
 
