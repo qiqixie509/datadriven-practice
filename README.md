@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [What the Card Remembers](./practice/python/what-the-card-remembers) | Python | Hard | 2026-10-14 |
 | [The Disputed Fare](./practice/python/the-disputed-fare) | Python | Medium | 2026-10-14 |
 | [The Table Thief](./practice/python/the-table-thief) | Python | Hard | 2026-10-14 |
-| [The Event Window](./practice/python/the-event-window) | Python | Medium | 2026-10-14 |
+| [Five Minutes of Fame](./practice/python/five-minutes-of-fame) | Python | Medium | 2026-10-14 |
 | [Ebb and Flow](./practice/sql/ebb-and-flow) | SQL | Hard | 2026-10-13 |
 | [Still Breathing](./practice/sql/still-breathing) | SQL | Medium | 2026-10-13 |
 | [Cloud Cover Charge](./practice/sql/cloud-cover-charge) | SQL | Hard | 2026-10-13 |

@@ -1,8 +1,8 @@
-# The Event Window
+# Five Minutes of Fame
 
-*A five-minute window is all that matters.*
+*You were huge 6 minutes ago*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_event_window)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/five_minutes_of_fame)
 
 ## How it went
 
