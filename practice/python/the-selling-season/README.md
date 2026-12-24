@@ -1,8 +1,8 @@
-# The Month-by-Month Snapshot
+# The Selling Season
 
-*Every salesperson has a story. The months just tell it sideways.*
+*Sell nothing and June never happened*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_month_by_month_snapshot)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/the_selling_season)
 
 ## How it went
 
