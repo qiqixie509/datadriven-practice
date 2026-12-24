@@ -24,7 +24,7 @@ Scored work from [DataDriven](https://datadriven.io/u/white_harbor_3003), commit
 | [No Days Off](./practice/python/no-days-off) | Python | Medium | 2026-10-13 |
 | [By Popular Demand](./practice/python/by-popular-demand) | Python | Hard | 2026-10-13 |
 | [The Selling Season](./practice/python/the-selling-season) | Python | Medium | 2026-10-13 |
-| [The Word Census](./practice/python/the-word-census) | Python | Medium | 2026-10-13 |
+| [Worth Repeating](./practice/python/worth-repeating) | Python | Medium | 2026-10-13 |
 | [Twice on the Wire](./practice/python/twice-on-the-wire) | Python | Easy | 2026-10-13 |
 | [Somewhere in Between](./practice/python/somewhere-in-between) | Python | Hard | 2026-10-13 |
 | [Single File](./practice/python/single-file) | Python | Medium | 2026-10-13 |

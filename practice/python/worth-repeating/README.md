@@ -1,8 +1,8 @@
-# The Word Census
+# Worth Repeating
 
-*Who said what - and how many times?*
+*This reviewer can't stop saying comfy*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/the_word_census)
+[Python · Medium · on DataDriven](https://datadriven.io/problems/worth_repeating)
 
 ## How it went
 
