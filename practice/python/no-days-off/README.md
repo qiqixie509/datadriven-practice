@@ -1,6 +1,6 @@
 # No Days Off
 
-*Show up every day. Miss one and the count starts over.*
+*His login streak outlasted the marriage*
 
 [Python · Medium · on DataDriven](https://datadriven.io/problems/no_days_off)
 
