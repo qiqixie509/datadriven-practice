@@ -1,6 +1,6 @@
 # Twice on the Wire
 
-*A dropped ACK makes the reader say it again. Keep the signal, drop the echo.*
+*Card readers repeat themselves when ignored*
 
 [Python · Easy · on DataDriven](https://datadriven.io/problems/twice_on_the_wire)
 
