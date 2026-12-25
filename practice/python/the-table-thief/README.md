@@ -1,6 +1,6 @@
 # The Table Thief
 
-*Somewhere in that query, tables are hiding.*
+*He only steals real names*
 
 [Python · Hard · on DataDriven](https://datadriven.io/problems/the_table_thief)
 
